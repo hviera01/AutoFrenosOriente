@@ -12,7 +12,7 @@
 ; -subirlo a mano al release de GitHub, ver ActualizacionService y version_app.dart-.
 
 #define MyAppName "Auto Frenos Oriente"
-#define MyAppVersion "27"
+#define MyAppVersion "28"
 #define MyAppExeName "sistema_ventas.exe"
 #define MyReleaseDir "..\..\build\windows\x64\runner\Release"
 
